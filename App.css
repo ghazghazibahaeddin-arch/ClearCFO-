@@ -1,0 +1,59 @@
+/* ClearCFO App Styles */
+
+/* Ensure smooth scrolling behavior */
+html {
+  scroll-behavior: auto;
+}
+
+/* Remove default margins and padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Ensure full width sections */
+section {
+  width: 100%;
+}
+
+/* Fix for pinned sections */
+.section-pinned {
+  will-change: transform;
+}
+
+/* Card hover effects */
+.card-dark {
+  transition: border-color 0.3s ease;
+}
+
+.card-dark:hover {
+  border-color: rgba(163, 247, 212, 0.15);
+}
+
+/* Image hover zoom */
+.card-image img {
+  transition: transform 0.6s ease;
+}
+
+.card-image:hover img {
+  transform: scale(1.03);
+}
+
+/* Button press effect */
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+/* Focus states for accessibility */
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #A3F7D4;
+  outline-offset: 2px;
+}
+
+/* Selection color */
+::selection {
+  background: rgba(163, 247, 212, 0.3);
+  color: #F5F7FF;
+}
